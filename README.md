@@ -2,6 +2,8 @@
 
 单文件 Three.js + MediaPipe 手势控制圣诞树。**整站只有一个 `index.html`**（约 66 KB），无需构建、无需 npm、无后端。
 
+- 🌐 线上地址：**https://clove-1221.github.io/christmas-tree/**
+- 本仓库：https://github.com/clove-1221/christmas-tree
 - 上游出处：[Hwescon/christmas-tree-v17.6](https://github.com/Hwescon/christmas-tree-v17.6)
 - 依赖均走公网 CDN：three@0.160.0、@mediapipe/tasks-vision@0.10.3、Google Fonts
 - 桌面端截图：`preview.png`　移动端截图：`preview-mobile.png`
